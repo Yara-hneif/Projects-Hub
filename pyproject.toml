@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "projects-hub"
+version = "1.0.0"
+description = "Hybrid Zero-Token Deterministic Scaffolder & Context-Isolated Spec-Driven AI Agent Framework"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Yara Hneif" }]
+keywords = ["spec-driven-development", "agentic-ai", "mcp", "kiro", "claude-code", "scaffolding", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Code Generators",
+]
+
+[project.scripts]
+projects-hub = "scripts.hub_engine:main"
+
+[tool.setuptools.packages.find]
+include = ["scripts*"]
