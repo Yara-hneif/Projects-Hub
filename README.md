@@ -97,10 +97,10 @@ python3 scripts/hub_engine.py --horizon 1 --domain 2 --name smart-k8s-router --i
 
 ---
 
-## Included Reference Blueprints
-This repository ships with 7 pre-architected engineering blueprints across Infrastructure, AI Agents, and Low-Level Systems:
-- **Near-Term:** `ai-gateway-proxy`, `mini-paas-orchestrator`, `autonomous-sre-agent`, `automated-rag-eval-pipeline`, `distributed-telemetry-pipeline`
-- **Long-Term:** `neuro-symbolic-finance-agent`, `cloud-thin-client-terminal`
+## Included Reference Examples
+To demonstrate the Spec-Driven blueprint structure out of the box, two reference examples are included:
+- **Near-Term Example:** `01-Near-Term-Projects/Infra-and-Cloud/ai-gateway-proxy`
+- **Long-Term Example:** `02-Long-Term-Projects/Hardware-and-Edge/cloud-thin-client-terminal`
 
 ---
 
