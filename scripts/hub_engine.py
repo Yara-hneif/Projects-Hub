@@ -92,8 +92,7 @@ def scaffold_project(
             },
             indent=2,
         )
-        + "
-",
+        + "\n",
         encoding="utf-8",
     )
 
