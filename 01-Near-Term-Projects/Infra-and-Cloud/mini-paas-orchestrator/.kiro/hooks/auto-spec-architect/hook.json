@@ -1,0 +1,13 @@
+{
+  "name": "Auto-Bootstrap Project Specs",
+  "version": "1.0.0",
+  "description": "Triggers specialized multi-step spec generation when a new project is scaffolded by hub_engine.py.",
+  "when": {
+    "type": "fileCreated",
+    "patterns": ["**/.kiro/.needs_agent_bootstrap"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Read .kiro/.needs_agent_bootstrap. Execute sequentially in 3 isolated passes: (1) Principal Systems Architect: populate docs/01-idea-and-vision.md, docs/02-architecture-and-specs.md (with Mermaid), and .kiro/specs/design.md; (2) MCP & Infra Engineer: configure mcp-configs/mcp.json and docs/03-mcp-and-tools.md with read-only guardrails; (3) SDD Tech Lead: populate docs/04-implementation-plan.md, .kiro/specs/tasks.md, and CV draft bullets in docs/05-benchmarks-and-cv.md. Remove .kiro/.needs_agent_bootstrap when finished."
+  }
+}

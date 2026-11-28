@@ -1,0 +1,35 @@
+name: Projects-Hub CI Validation
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  validate-workspace:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pytest
+        run: pip install pytest
+
+      - name: Validate JSON configurations (MCP & Kiro Hooks)
+        run: |
+          python3 -c '
+          import glob, json
+          for path in glob.glob("**/*.json", recursive=True):
+              with open(path, encoding="utf-8") as f:
+                  json.load(f)
+              print("Valid JSON:", path)
+          '
+
+      - name: Run hub_engine test suite
+        run: pytest -v
